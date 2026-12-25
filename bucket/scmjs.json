@@ -1,12 +1,12 @@
 {
-    "version": "0.21.0",
+    "version": "0.22.0",
     "description": "StarCraft: Brood War maps, replays and bots from the command line.",
     "homepage": "https://docs.scmjs.dev/cli/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/scm-js/scm-js/releases/download/v0.21.0/scmjs-cli-windows-x64.zip",
-            "hash": "da2e149aaa5916f42850e2e21cf4d12e544148efe00ab1e17953263c0de7c73f"
+            "url": "https://github.com/scm-js/scm-js/releases/download/v0.22.0/scmjs-cli-windows-x64.zip",
+            "hash": "f83290b27d7823d04bbf0940b4a11879d4902f31352791e08df60a72561ef2a1"
         }
     },
     "bin": "scmjs.exe",
